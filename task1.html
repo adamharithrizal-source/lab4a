@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Paragraph Content</title>
+</head>
+<body>
+
+<div id="myElement">
+    <p>Welcome to my website!</p>
+</div>
+
+<button onclick="changeContent()">Click to change</button>
+
+<script>
+    function changeContent() {
+        document.querySelector("#myElement p").innerHTML = "Hello there!";
+    }
+</script>
+
+</body>
+</html>
